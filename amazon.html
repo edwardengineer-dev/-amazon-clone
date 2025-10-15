@@ -1,0 +1,1993 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazone Clone</title>
+    <link rel="stylesheet" href="amazon.css">
+</head>
+<body>
+    <header>
+        <section class="left-section">
+            <a href=".">
+                <img src="Amazon images/amazon-logo-white.png"
+                 alt="amazon-logo-white"
+                 loading="lazy"
+                 width="190px"
+                 height="60px"
+                 class="amazon-logo-white"
+                 >
+            </a>
+        </section>
+        <section class="middle-section">
+            <input 
+                type="text" 
+                id="search-input" 
+                name="q" 
+                placeholder="Search Amazon" 
+                aria-label="Search products"
+                autocomplete="off"
+                class="search-bar"
+            >
+            <button type="submit" id="search-button">
+                <img src="Amazon images/search-icon.png" alt="Search" class="search-icon">
+            </button>
+        </section>
+        <section class="right-section">
+            <a href="" class="orders-link">
+                <span class="returns-text">Returns</span>
+                <span class="order-text">& Orders</span>
+            </a>
+            <a href="" class="cart-link">
+                <div class="cart-number">0</div>
+                <img src="Amazon images/cart-icon.png" alt="cart-icon" class="cart-icon">
+                
+            </a>
+        </section>
+    </header>
+    <main>
+        <div class="products-container"></div>
+        <!--
+        <div class="product">
+            <div class="product-image">
+                <img src="Amazon images/athletic-cotton-socks-6-pairs.jpg" 
+                alt="cotton socks"
+                width="679px"
+                height="753px"
+                loading="lazy"
+                class="Imageproduct"
+                >
+            </div>
+            <div class="product-description">
+                <p>Black and grey athletic cotton socks</p>
+            </div>
+            <div class="product-rating">
+                <img src="Amazon images/rating-45.png" 
+                    alt="rating"
+                    width="192px"
+                    height="38px"
+                    loading="lazy"
+                    class="rating-image"
+                    >
+                    <p class="rating-quantity">87</p>
+            </div>
+            <div class="product-price">
+                <p>$10.90</p>
+            </div>
+            <div class="product-quantity">
+                <select name="js-quantity" id="js-quantity">
+                    <option selected value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+            <div class="product-spacer"></div>
+            <div class="added-to-cart-message"></div>
+            <div class="button">
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+        <div class="product">
+            <div class="product-image">
+                <img src="Amazon images/intermediate-composite-basketball.jpg" 
+                alt="basketball"
+                width="679px"
+                height="753px"
+                loading="lazy"
+                class="Imageproduct"
+                >
+            </div>
+            <div class="product-description">
+                <p>Intermediate size Basket ball</p>
+            </div>
+            <div class="product-rating">
+                <img src="Amazon images/rating-4.png" 
+                    alt="rating"
+                    width="192px"
+                    height="38px"
+                    loading="lazy"
+                    class="rating-image"
+                    >
+                    <p class="rating-quantity">127</p>
+            </div>
+            <div class="product-price">
+                <p>$20.95</p>
+            </div>
+            <div class="product-quantity">
+                <select name="js-quantity" id="js-quantity">
+                    <option selected value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+            <div class="product-spacer"></div>
+            <div class="added-to-cart-message"></div>
+            <div class="button">
+                <button class="add-to-cart" id="socks-btn">Add to Cart</button>
+            </div>
+        </div>
+        
+        <div class="product">
+            <div class="product-image">
+                <img src="Amazon images/men-golf-polo-t-shirt-blue.jpg" 
+                alt="cotton socks"
+                width="679px"
+                height="753px"
+                loading="lazy"
+                class="Imageproduct"
+                >
+            </div>
+            <div class="product-description">
+                <p>Adult Plain Cotton T-shirt -2 pack</p>
+            </div>
+            <div class="product-rating">
+                <img src="Amazon images/rating-45.png" 
+                    alt="rating"
+                    width="192px"
+                    height="38px"
+                    loading="lazy"
+                    class="rating-image"
+                    >
+                    <p class="rating-quantity">56</p>
+            </div>
+            <div class="product-price">
+                <p>$7.99</p>
+            </div>
+            <div class="product-quantity">
+                <select name="js-quantity" id="js-quantity">
+                    <option selected value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+            <div class="product-spacer"></div>
+            <div class="added-to-cart-message"></div>
+            <div class="button">
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+        <div class="product">
+            <div class="product-image">
+                <img src="Amazon images/black-2-slot-toaster.jpg" 
+                alt="cotton socks"
+                width="679px"
+                height="753px"
+                loading="lazy"
+                class="Imageproduct"
+                >
+            </div>
+            <div class="product-description">
+                <p>Black and grey athletic cotton socks</p>
+            </div>
+            <div class="product-rating">
+                <img src="Amazon images/rating-5.png" 
+                    alt="rating"
+                    width="192px"
+                    height="38px"
+                    loading="lazy"
+                    class="rating-image"
+                    >
+                    <p class="rating-quantity">2197</p>
+            </div>
+            <div class="product-price">
+                <p>$18.99</p>
+            </div>
+            <div class="product-quantity">
+                <select name="js-quantity" id="js-quantity">
+                    <option selected value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+            <div class="product-spacer"></div>
+            <div class="added-to-cart-message"></div>
+            <div class="button">
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+        <div class="product">
+            <div class="product-image">
+                <img src="Amazon images/6-piece-white-dinner-plate-set.jpg" 
+                alt="cotton socks"
+                width="679px"
+                height="753px"
+                loading="lazy"
+                class="Imageproduct"
+                >
+            </div>
+            <div class="product-description">
+                <p>6 piece White Dinner Plates</p>
+            </div>
+            <div class="product-rating">
+                <img src="Amazon images/rating-4.png" 
+                    alt="rating"
+                    width="192px"
+                    height="38px"
+                    loading="lazy"
+                    class="rating-image"
+                    >
+                    <p class="rating-quantity">37</p>
+            </div>
+            <div class="product-price">
+                <p>$20.67</p>
+            </div>
+            <div class="product-quantity">
+                <select name="js-quantity" id="js-quantity">
+                    <option selected value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+            <div class="product-spacer"></div>
+            <div class="added-to-cart-message"></div>
+            <div class="button">
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+        <div class="product">
+            <div class="product-image">
+                <img src="Amazon images/6-piece-non-stick-baking-set.webp" 
+                alt="cotton socks"
+                width="679px"
+                height="753px"
+                loading="lazy"
+                class="Imageproduct"
+                >
+            </div>
+            <div class="product-description">
+                <p>6-piece Nonstick, Carbon Steel Oval Bakewave Baking Set</p>
+            </div>
+            <div class="product-rating">
+                <img src="Amazon images/rating-45.png" 
+                    alt="rating"
+                    width="192px"
+                    height="38px"
+                    loading="lazy"
+                    class="rating-image"
+                    >
+                    <p class="rating-quantity">175</p>
+            </div>
+            <div class="product-price">
+                <p>$34.99</p>
+            </div>
+            <div class="product-quantity">
+                <select name="js-quantity" id="js-quantity">
+                    <option selected value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+            <div class="product-spacer"></div>
+            <div class="added-to-cart-message"></div>
+            <div class="button">
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+        <div class="product">
+            <div class="product-image">
+                <img src="Amazon images/plain-hooded-fleece-sweatshirt-yellow.jpg" 
+                alt="cotton socks"
+                width="679px"
+                height="753px"
+                loading="lazy"
+                class="Imageproduct"
+                >
+            </div>
+            <div class="product-description">
+                <p>Plain Hooded Fleece Sweatshirt</p>
+            </div>
+            <div class="product-rating">
+                <img src="Amazon images/rating-45.png" 
+                    alt="rating"
+                    width="192px"
+                    height="38px"
+                    loading="lazy"
+                    class="rating-image"
+                    >
+                    <p class="rating-quantity">317</p>
+            </div>
+            <div class="product-price">
+                <p>$24.00</p>
+            </div>
+            <div class="product-quantity">
+                <select name="js-quantity" id="js-quantity">
+                    <option selected value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+            <div class="product-spacer"></div>
+            <div class="added-to-cart-message"></div>
+            <div class="button">
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+        <div class="product">
+            <div class="product-image">
+                <img src="Amazon images/cotton-bath-towels-teal.webp" 
+                alt="towel"
+                width="679px"
+                height="753px"
+                loading="lazy"
+                class="Imageproduct"
+                >
+            </div>
+            <div class="product-description">
+                <p>Luxury Towel Set - Graphite Gray</p>
+            </div>
+            <div class="product-rating">
+                <img src="Amazon images/rating-45.png" 
+                    alt="rating"
+                    width="192px"
+                    height="38px"
+                    loading="lazy"
+                    class="rating-image"
+                    >
+                    <p class="rating-quantity">144</p>
+            </div>
+            <div class="product-price">
+                <p>$35.99</p>
+            </div>
+            <div class="product-quantity">
+                <select name="js-quantity" id="js-quantity">
+                    <option selected value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+            <div class="product-spacer"></div>
+            <div class="added-to-cart-message"></div>
+            <div class="button">
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+        <div class="product">
+            <div class="product-image">
+                <img src="Amazon images/liquid-laundry-detergent-plain.jpg" 
+                alt="liquid-laundry"
+                width="679px"
+                height="753px"
+                loading="lazy"
+                class="Imageproduct"
+                >
+            </div>
+            <div class="product-description">
+                <p>Liquid Laundry Detergent, 110 Loads, 82.5 Fl Oz</p>
+            </div>
+            <div class="product-rating">
+                <img src="Amazon images/rating-45.png" 
+                    alt="rating"
+                    width="192px"
+                    height="38px"
+                    loading="lazy"
+                    class="rating-image"
+                    >
+                    <p class="rating-quantity">305</p>
+            </div>
+            <div class="product-price">
+                <p>$28.99</p>
+            </div>
+            <div class="product-quantity">
+                <select name="js-quantity" id="js-quantity">
+                    <option selected value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+            <div class="product-spacer"></div>
+            <div class="added-to-cart-message"></div>
+            <div class="button">
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+        <div class="product">
+            <div class="product-image">
+                <img src="Amazon images/knit-athletic-sneakers-gray.jpg" 
+                alt="grey snickers"
+                width="679px"
+                height="753px"
+                loading="lazy"
+                class="Imageproduct"
+                >
+                <p class="rating-quantity">89</p>
+            </div>
+            <div class="product-description">
+                <p>Waterproof Knit Athletic Sneakers - Gray</p>
+            </div>
+            <div class="product-rating">
+                <img src="Amazon images/rating-4.png" 
+                    alt="rating"
+                    width="192px"
+                    height="38px"
+                    loading="lazy"
+                    class="rating-image"
+                    >
+            </div>
+            <div class="product-price">
+                <p>$33.90</p>
+            </div>
+            <div class="product-quantity">
+                <select name="js-quantity" id="js-quantity">
+                    <option selected value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+            <div class="product-spacer"></div>
+            <div class="added-to-cart-message"></div>
+            <div class="button">
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="product">
+            <div class="product-image">
+                <img src="Amazon images/women-chiffon-beachwear-coverup-black.jpg" 
+                alt="women chiffon"
+                width="679px"
+                height="753px"
+                loading="lazy"
+                class="Imageproduct"
+                >
+            </div>
+            <div class="product-description">
+                <p>Women's Chiffon Beachwear Cover Up - Black</p>
+            </div>
+            <div class="product-rating">
+                <img src="Amazon images/rating-45.png" 
+                    alt="rating"
+                    width="192px"
+                    height="38px"
+                    loading="lazy"
+                    class="rating-image"
+                    >
+                    <p class="rating-quantity">235</p>
+
+            </div>
+            <div class="product-price">
+                <p>$20.70</p>
+            </div>
+            <div class="product-quantity">
+                <select name="js-quantity" id="js-quantity">
+                    <option selected value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+            <div class="product-spacer"></div>
+            <div class="added-to-cart-message"></div>
+            <div class="button">
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+        <div class="product">
+            <div class="product-image">
+                <img src="Amazon images/round-sunglasses-black.jpg" 
+                alt="cotton socks"
+                width="679px"
+                height="753px"
+                loading="lazy"
+                class="Imageproduct"
+                >
+            </div>
+            <div class="product-description">
+                <p>Round Sunglasses</p>
+            </div>
+            <div class="product-rating">
+                <img src="Amazon images/rating-45.png" 
+                    alt="rating"
+                    width="192px"
+                    height="38px"
+                    loading="lazy"
+                    class="rating-image"
+                    >
+                    <p class="rating-quantity">30</p>
+            </div>
+            <div class="product-price">
+                <p>$15.60</p>
+            </div>
+            <div class="product-quantity">
+                <select name="js-quantity" id="js-quantity">
+                    <option selected value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+            <div class="product-spacer"></div>
+            <div class="added-to-cart-message"></div>
+            <div class="button">
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+        <div class="product">
+            <div class="product-image">
+                <img src="Amazon images/women-beach-sandals.jpg" 
+                alt="women-beach-sandals"
+                width="679px"
+                height="753px"
+                loading="lazy"
+                class="Imageproduct"
+                >
+            </div>
+            <div class="product-description">
+                <p>Women's Two Strap Buckle Sandals - Tan</p>
+            </div>
+            <div class="product-rating">
+                <img src="Amazon images/rating-45.png" 
+                    alt="rating"
+                    width="192px"
+                    height="38px"
+                    loading="lazy"
+                    class="rating-image"
+                    >
+                    <p class="rating-quantity">562</p>
+            </div>
+            <div class="product-price">
+                <p>$24.99</p>
+            </div>
+            <div class="product-quantity">
+                <select name="js-quantity" id="js-quantity">
+                    <option selected value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+            <div class="product-spacer"></div>
+            <div class="added-to-cart-message"></div>
+            <div class="button">
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+        <div class="product">
+            <div class="product-image">
+                <img src="Amazon images/blackout-curtain-set-beige.webp" 
+                alt="blackout-curtain-set-beige"
+                width="679px"
+                height="753px"
+                loading="lazy"
+                class="Imageproduct"
+                >
+            </div>
+            <div class="product-description">
+                <p>Blackout Curtains Set 4-Pack - Beige</p>
+            </div>
+            <div class="product-rating">
+                <img src="Amazon images/rating-45.png" 
+                    alt="rating"
+                    width="192px"
+                    height="38px"
+                    loading="lazy"
+                    class="rating-image"
+                    >
+                    <p class="rating-quantity">232</p>
+            </div>
+            <div class="product-price">
+                <p>$45.99</p>
+            </div>
+            <div class="product-quantity">
+                <select name="js-quantity" id="js-quantity">
+                    <option selected value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+            <div class="product-spacer"></div>
+            <div class="added-to-cart-message"></div>
+            <div class="button">
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+        <div class="product">
+            <div class="product-image">
+                <img src="Amazon images/men-slim-fit-summer-shorts-gray.jpg" 
+                alt="men-slim-fit-summer-shorts-gray"
+                width="679px"
+                height="753px"
+                loading="lazy"
+                class="Imageproduct"
+                >
+            </div>
+            <div class="product-description">
+                <p>Men's Slim-Fit Summer Shorts</p>
+            </div>
+            <div class="product-rating">
+                <img src="Amazon images/rating-4.png" 
+                    alt="rating"
+                    width="192px"
+                    height="38px"
+                    loading="lazy"
+                    class="rating-image"
+                    >
+                    <p class="rating-quantity">160</p>
+            </div>
+            <div class="product-price">
+                <p>$16.99</p>
+            </div>
+            <div class="product-quantity">
+                <select name="js-quantity" id="js-quantity">
+                    <option selected value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+            <div class="product-spacer"></div>
+            <div class="added-to-cart-message"></div>
+            <div class="button">
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="product">
+            <div class="product-image">
+                <img src="Amazon images/electric-glass-and-steel-hot-water-kettle.webp" 
+                alt="electric-glass-and-steel-hot-water-kettle"
+                width="679px"
+                height="753px"
+                loading="lazy"
+                class="Imageproduct"
+                >
+            </div>
+            <div class="product-description">
+                <p>Electric Glass and Steel Hot Tea Water Kettle - 1.7-Liter</p>
+            </div>
+            <div class="product-rating">
+                <img src="Amazon images/rating-5.png" 
+                    alt="rating"
+                    width="192px"
+                    height="38px"
+                    loading="lazy"
+                    class="rating-image"
+                    >
+                    <p class="rating-quantity">846</p>
+            </div>
+            <div class="product-price">
+                <p>$30.74</p>
+            </div>
+            <div class="product-quantity">
+                <select name="js-quantity" id="js-quantity">
+                    <option selected value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+            <div class="product-spacer"></div>
+            <div class="added-to-cart-message"></div>
+            <div class="button">
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+        <div class="product">
+            <div class="product-image">
+                <img src="Amazon images/facial-tissue-2-ply-18-boxes.jpg" 
+                alt="facial-tissue-2-ply-18-boxes"
+                width="679px"
+                height="753px"
+                loading="lazy"
+                class="Imageproduct"
+                >
+            </div>
+            <div class="product-description">
+                <p>Ultra Soft Tissue 2-Ply - 18 Box</p>
+            </div>
+            <div class="product-rating">
+                <img src="Amazon images/rating-45.png" 
+                    alt="rating"
+                    width="192px"
+                    height="38px"
+                    loading="lazy"
+                    class="rating-image"
+                    >
+                    <p class="rating-quantity">99</p>
+            </div>
+            <div class="product-price">
+                <p>$23.74</p>
+            </div>
+            <div class="product-quantity">
+                <select name="js-quantity" id="js-quantity">
+                    <option selected value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+            <div class="product-spacer"></div>
+            <div class="added-to-cart-message"></div>
+            <div class="button">
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+        <div class="product">
+            <div class="product-image">
+                <img src="Amazon images/straw-sunhat.webp" 
+                alt="straw-sunhat"
+                width="679px"
+                height="753px"
+                loading="lazy"
+                class="Imageproduct"
+                >
+            </div>
+            <div class="product-description">
+                <p>Straw Lifeguard Sun Hat</p>
+            </div>
+            <div class="product-rating">
+                <img src="Amazon images/rating-4.png" 
+                    alt="rating"
+                    width="192px"
+                    height="38px"
+                    loading="lazy"
+                    class="rating-image"
+                    >
+                    <p class="rating-quantity">215</p>
+            </div>
+            <div class="product-price">
+                <p>$22.00</p>
+            </div>
+            <div class="product-quantity">
+                <select name="js-quantity" id="js-quantity">
+                    <option selected value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+            <div class="product-spacer"></div>
+            <div class="added-to-cart-message"></div>
+            <div class="button">
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+        <div class="product">
+            <div class="product-image">
+                <img src="Amazon images/sky-flower-stud-earrings.webp" 
+                alt="sky-flower-stud-earrings"
+                width="679px"
+                height="753px"
+                loading="lazy"
+                class="Imageproduct"
+                >
+            </div>
+            <div class="product-description">
+                <p>Sterling Silver Sky Flower Stud Earrings</p>
+            </div>
+            <div class="product-rating">
+                <img src="Amazon images/rating-45.png" 
+                    alt="rating"
+                    width="192px"
+                    height="38px"
+                    loading="lazy"
+                    class="rating-image"
+                    >
+                    <p class="rating-quantity">52</p>
+            </div>
+            <div class="product-price">
+                <p>$17.99</p>
+            </div>
+            <div class="product-quantity">
+                <select name="js-quantity" id="js-quantity">
+                    <option selected value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+            <div class="product-spacer"></div>
+            <div class="added-to-cart-message"></div>
+            <div class="button">
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+        <div class="product">
+            <div class="product-image">
+                <img src="Amazon images/women-stretch-popover-hoodie-black.jpg" 
+                alt="women-stretch-popover-hoodie-black"
+                width="679px"
+                height="753px"
+                loading="lazy"
+                class="Imageproduct"
+                >
+            </div>
+            <div class="product-description">
+                <p>Women's Stretch Popover Hoodie</p>
+            </div>
+            <div class="product-rating">
+                <img src="Amazon images/rating-45.png" 
+                    alt="rating"
+                    width="192px"
+                    height="38px"
+                    loading="lazy"
+                    class="rating-image"
+                    >
+                    <p class="rating-quantity">2465</p>
+            </div>
+            <div class="product-price">
+                <p>$13.74</p>
+            </div>
+            <div class="product-quantity">
+                <select name="js-quantity" id="js-quantity">
+                    <option selected value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+            <div class="product-spacer"></div>
+            <div class="added-to-cart-message"></div>
+            <div class="button">
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+        <div class="product">
+            <div class="product-image">
+                <img src="Amazon images/bathroom-rug.jpg" 
+                alt="bathroom-rug"
+                width="679px"
+                height="753px"
+                loading="lazy"
+                class="Imageproduct"
+                >
+            </div>
+            <div class="product-description">
+                <p>Bathroom Bath Rug Mat 20 x 31 Inch - Grey</p>
+            </div>
+            <div class="product-rating">
+                <img src="Amazon images/rating-45.png" 
+                    alt="rating"
+                    width="192px"
+                    height="38px"
+                    loading="lazy"
+                    class="rating-image"
+                    >
+                    <p class="rating-quantity">119</p>
+            </div>
+            <div class="product-price">
+                <p>$12.50</p>
+            </div>
+            <div class="product-quantity">
+                <select name="js-quantity" id="js-quantity">
+                    <option selected value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+            <div class="product-spacer"></div>
+            <div class="added-to-cart-message"></div>
+            <div class="button">
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+        <div class="product">
+            <div class="product-image">
+                <img src="Amazon images/women-knit-ballet-flat-black.jpg" 
+                alt="women-knit-ballet-flat-black"
+                width="679px"
+                height="753px"
+                loading="lazy"
+                class="Imageproduct"
+                >
+            </div>
+            <div class="product-description">
+                <p>Women's Knit Ballet Flat</p>
+            </div>
+            <div class="product-rating">
+                <img src="Amazon images/rating-4.png" 
+                    alt="rating"
+                    width="192px"
+                    height="38px"
+                    loading="lazy"
+                    class="rating-image"
+                    >
+                    <p class="rating-quantity">326</p>
+            </div>
+            <div class="product-price">
+                <p>$26.40</p>
+            </div>
+            <div class="product-quantity">
+                <select name="js-quantity" id="js-quantity">
+                    <option selected value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+            <div class="product-spacer"></div>
+            <div class="added-to-cart-message"></div>
+            <div class="button">
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+        <div class="product">
+            <div class="product-image">
+                <img src="Amazon images/men-golf-polo-t-shirt-blue.jpg" 
+                alt="cotton socks"
+                width="679px"
+                height="753px"
+                loading="lazy"
+                class="Imageproduct"
+                >
+            </div>
+            <div class="product-description">
+                <p>Men's Regular-Fit Quick-Dry Golf Polo Shirt</p>
+            </div>
+            <div class="product-rating">
+                <img src="Amazon images/rating-45.png" 
+                    alt="rating"
+                    width="192px"
+                    height="38px"
+                    loading="lazy"
+                    class="rating-image"
+                    >
+                    <p class="rating-quantity">2556</p>
+            </div>
+            <div class="product-price">
+                <p>$15.99</p>
+            </div>
+            <div class="product-quantity">
+                <select name="js-quantity" id="js-quantity">
+                    <option selected value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+            <div class="product-spacer"></div>
+            <div class="added-to-cart-message"></div>
+            <div class="button">
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+        <div class="product">
+            <div class="product-image">
+                <img src="Amazon images/athletic-cotton-socks-6-pairs.jpg" 
+                alt="cotton socks"
+                width="679px"
+                height="753px"
+                loading="lazy"
+                class="Imageproduct"
+                >
+            </div>
+            <div class="product-description">
+                <p>Trash Can with Foot Pedal - Brushed Stainless Steel</p>
+            </div>
+            <div class="product-rating">
+                <img src="Amazon images/rating-45.png" 
+                    alt="rating"
+                    width="192px"
+                    height="38px"
+                    loading="lazy"
+                    class="rating-image"
+                    >
+                    <p class="rating-quantity">2286</p>
+            </div>
+            <div class="product-price">
+                <p>$83.00</p>
+            </div>
+            <div class="product-quantity">
+                <select name="js-quantity" id="js-quantity">
+                    <option selected value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+            <div class="product-spacer"></div>
+            <div class="added-to-cart-message"></div>
+            <div class="button">
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+        <div class="product">
+            <div class="product-image">
+                <img src="Amazon images/duvet-cover-set-blue-twin.jpg" 
+                alt="cotton socks"
+                width="679px"
+                height="753px"
+                loading="lazy"
+                class="Imageproduct"
+                >
+            </div>
+            <div class="product-description">
+                <p>Duvet Cover Set with Zipper Closure</p>
+            </div>
+            <div class="product-rating">
+                <img src="Amazon images/rating-4.png" 
+                    alt="rating"
+                    width="192px"
+                    height="38px"
+                    loading="lazy"
+                    class="rating-image"
+                    >
+                    <p class="rating-quantity">456</p>
+            </div>
+            <div class="product-price">
+                <p>$23.99</p>
+            </div>
+            <div class="product-quantity">
+                <select name="js-quantity" id="js-quantity">
+                    <option selected value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+            <div class="product-spacer"></div>
+            <div class="added-to-cart-message"></div>
+            <div class="button">
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="product">
+            <div class="product-image">
+                <img src="Amazon images/women-chunky-beanie-gray.webp" 
+                alt="women-chunky-beanie-gray"
+                width="679px"
+                height="753px"
+                loading="lazy"
+                class="Imageproduct"
+                >
+            </div>
+            <div class="product-description">
+                <p>Women's Chunky Cable Beanie - Gray</p>
+            </div>
+            <div class="product-rating">
+                <img src="Amazon images/rating-5.png" 
+                    alt="rating"
+                    width="192px"
+                    height="38px"
+                    loading="lazy"
+                    class="rating-image"
+                    >
+                    <p class="rating-quantity">83</p>
+            </div>
+            <div class="product-price">
+                <p>$12.50</p>
+            </div>
+            <div class="product-quantity">
+                <select name="js-quantity" id="js-quantity">
+                    <option selected value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+            <div class="product-spacer"></div>
+            <div class="added-to-cart-message"></div>
+            <div class="button">
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+        <div class="product">
+            <div class="product-image">
+                <img src="Amazon images/men-chino-pants-beige.jpg" 
+                alt="men-chino-pants-beige"
+                width="679px"
+                height="753px"
+                loading="lazy"
+                class="Imageproduct"
+                >
+            </div>
+            <div class="product-description">
+                <p>Men's Classic-fit Pleated Chino Pants</p>
+            </div>
+            <div class="product-rating">
+                <img src="Amazon images/rating-45.png" 
+                    alt="rating"
+                    width="192px"
+                    height="38px"
+                    loading="lazy"
+                    class="rating-image"
+                    >
+                    <p class="rating-quantity">9017</p>
+            </div>
+            <div class="product-price">
+                <p>$22.90</p>
+            </div>
+            <div class="product-quantity">
+                <select name="js-quantity" id="js-quantity">
+                    <option selected value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+            <div class="product-spacer"></div>
+            <div class="added-to-cart-message"></div>
+            <div class="button">
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+        <div class="product">
+            <div class="product-image">
+                <img src="Amazon images/men-athletic-shoes-green.jpg" 
+                alt="men-athletic-shoes-green"
+                width="679px"
+                height="753px"
+                loading="lazy"
+                class="Imageproduct"
+                >
+            </div>
+            <div class="product-description">
+                <p>Black and grey athletic cotton socks</p>
+            </div>
+            <div class="product-rating">
+                <img src="Amazon images/rating-4.png" 
+                    alt="rating"
+                    width="192px"
+                    height="38px"
+                    loading="lazy"
+                    class="rating-image"
+                    >
+                    <p class="rating-quantity">229</p>
+            </div>
+            <div class="product-price">
+                <p>$38.90</p>
+            </div>
+            <div class="product-quantity">
+                <select name="js-quantity" id="js-quantity">
+                    <option selected value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+            <div class="product-spacer"></div>
+            <div class="added-to-cart-message"></div>
+            <div class="button">
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+        <div class="product">
+            <div class="product-image">
+                <img src="Amazon images/men-navigator-sunglasses-brown.jpg" 
+                alt="men-navigator-sunglasses-brown"
+                width="679px"
+                height="753px"
+                loading="lazy"
+                class="Imageproduct"
+                >
+            </div>
+            <div class="product-description">
+                <p>Men's Navigator Sunglasses Pilot</p>
+            </div>
+            <div class="product-rating">
+                <img src="Amazon images/rating-4.png" 
+                    alt="rating"
+                    width="192px"
+                    height="38px"
+                    loading="lazy"
+                    class="rating-image"
+                    >
+                    <p class="rating-quantity">42</p>
+            </div>
+            <div class="product-price">
+                <p>$16.90</p>
+            </div>
+            <div class="product-quantity">
+                <select name="js-quantity" id="js-quantity">
+                    <option selected value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+            <div class="product-spacer"></div>
+            <div class="added-to-cart-message"></div>
+            <div class="button">
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+        <div class="product">
+            <div class="product-image">
+                <img src="Amazon images/non-stick-cooking-set-15-pieces.webp" 
+                alt="non-stick-cooking-set-15-pieces"
+                width="679px"
+                height="753px"
+                loading="lazy"
+                class="Imageproduct"
+                >
+            </div>
+            <div class="product-description">
+                <p>Non-Stick Cookware Set, Pots, Pans and Utensils-15pieces</p>
+            </div>
+            <div class="product-rating">
+                <img src="Amazon images/rating-45.png" 
+                    alt="rating"
+                    width="192px"
+                    height="38px"
+                    loading="lazy"
+                    class="rating-image"
+                    >
+                    <p class="rating-quantity">511</p>
+            </div>
+            <div class="product-price">
+                <p>$67.97</p>
+            </div>
+            <div class="product-quantity">
+                <select name="js-quantity" id="js-quantity">
+                    <option selected value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+            <div class="product-spacer"></div>
+            <div class="added-to-cart-message"></div>
+            <div class="button">
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+        <div class="product">
+            <div class="product-image">
+                <img src="Amazon images/vanity-mirror-silver.jpg" 
+                alt="vanity-mirror-silver"
+                width="679px"
+                height="753px"
+                loading="lazy"
+                class="Imageproduct"
+                >
+            </div>
+            <div class="product-description">
+                <p>Vanity Mirror with Heavy Base - Chrome</p>
+            </div>
+            <div class="product-rating">
+                <img src="Amazon images/rating-45.png" 
+                    alt="rating"
+                    width="192px"
+                    height="38px"
+                    loading="lazy"
+                    class="rating-image"
+                    >
+                    <p class="rating-quantity">130</p>
+            </div>
+            <div class="product-price">
+                <p>$16.49</p>
+            </div>
+            <div class="product-quantity">
+                <select name="js-quantity" id="js-quantity">
+                    <option selected value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+            <div class="product-spacer"></div>
+            <div class="added-to-cart-message"></div>
+            <div class="button">
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+        <div class="product">
+            <div class="product-image">
+                <img src="Amazon images/women-french-terry-fleece-jogger-camo.jpg" 
+                alt="women-french-terry-fleece-jogger-camo"
+                width="679px"
+                height="753px"
+                loading="lazy"
+                class="Imageproduct"
+                >
+            </div>
+            <div class="product-description">
+                <p>Women's Fleece Jogger Sweatpant</p>
+            </div>
+            <div class="product-rating">
+                <img src="Amazon images/rating-45.png" 
+                    alt="rating"
+                    width="192px"
+                    height="38px"
+                    loading="lazy"
+                    class="rating-image"
+                    >
+                    <p class="rating-quantity">248</p>
+            </div>
+            <div class="product-price">
+                <p>$24.00</p>
+            </div>
+            <div class="product-quantity">
+                <select name="js-quantity" id="js-quantity">
+                    <option selected value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+            <div class="product-spacer"></div>
+            <div class="added-to-cart-message"></div>
+            <div class="button">
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+        <div class="product">
+            <div class="product-image">
+                <img src="Amazon images/double-elongated-twist-french-wire-earrings.webp" 
+                alt="double-elongated-twist-french-wire-earrings"
+                width="679px"
+                height="753px"
+                loading="lazy"
+                class="Imageproduct"
+                >
+            </div>
+            <div class="product-description">
+                <p>Double Oval Twist French Wire Earrings - Gold</p>
+            </div>
+            <div class="product-rating">
+                <img src="Amazon images/rating-45.png" 
+                    alt="rating"
+                    width="192px"
+                    height="38px"
+                    loading="lazy"
+                    class="rating-image"
+                    >
+                    <p class="rating-quantity">117</p>
+            </div>
+            <div class="product-price">
+                <p>$24.00</p>
+            </div>
+            <div class="product-quantity">
+                <select name="js-quantity" id="js-quantity">
+                    <option selected value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+            <div class="product-spacer"></div>
+            <div class="added-to-cart-message"></div>
+            <div class="button">
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+        <div class="product">
+            <div class="product-image">
+                <img src="Amazon images/round-airtight-food-storage-containers.jpg" 
+                alt="round-airtight-food-storage-containers"
+                width="679px"
+                height="753px"
+                loading="lazy"
+                class="Imageproduct"
+                >
+            </div>
+            <div class="product-description">
+                <p>Round Airtight Food Storage Containers - 5 Piece</p>
+            </div>
+            <div class="product-rating">
+                <img src="Amazon images/rating-4.png" 
+                    alt="rating"
+                    width="192px"
+                    height="38px"
+                    loading="lazy"
+                    class="rating-image"
+                    >
+                    <p class="rating-quantity">126</p>
+            </div>
+            <div class="product-price">
+                <p>$28.99</p>
+            </div>
+            <div class="product-quantity">
+                <select name="js-quantity" id="js-quantity">
+                    <option selected value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+            <div class="product-spacer"></div>
+            <div class="added-to-cart-message"></div>
+            <div class="button">
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+        <div class="product">
+            <div class="product-image">
+                <img src="Amazon images/coffeemaker-with-glass-carafe-black.jpg" 
+                alt="coffeemaker-with-glass-carafe-black"
+                width="679px"
+                height="753px"
+                loading="lazy"
+                class="Imageproduct"
+                >
+            </div>
+            <div class="product-description">
+                <p>Coffeemaker with Glass Carafe and Reusable Filter</p>
+            </div>
+            <div class="product-rating">
+                <img src="Amazon images/rating-45.png" 
+                    alt="rating"
+                    width="192px"
+                    height="38px"
+                    loading="lazy"
+                    class="rating-image"
+                    >
+                    <p class="rating-quantity">1211</p>
+            </div>
+            <div class="product-price">
+                <p>$22.50</p>
+            </div>
+            <div class="product-quantity">
+                <select name="js-quantity" id="js-quantity">
+                    <option selected value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+            <div class="product-spacer"></div>
+            <div class="added-to-cart-message"></div>
+            <div class="button">
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+        <div class="product">
+            <div class="product-image">
+                <img src="Amazon images/blackout-curtains-black.jpg" 
+                alt="blackout-curtains-black"
+                width="679px"
+                height="753px"
+                loading="lazy"
+                class="Imageproduct"
+                >
+            </div>
+            <div class="product-description">
+                <p>Blackout Curtains Set 42 x 84-Inch - Black, 2 Panels</p>
+            </div>
+            <div class="product-rating">
+                <img src="Amazon images/rating-45.png" 
+                    alt="rating"
+                    width="192px"
+                    height="38px"
+                    loading="lazy"
+                    class="rating-image"
+                    >
+                    <p class="rating-quantity">363</p>
+            </div>
+            <div class="product-price">
+                <p>$30.99</p>
+            </div>
+            <div class="product-quantity">
+                <select name="js-quantity" id="js-quantity">
+                    <option selected value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+            <div class="product-spacer"></div>
+            <div class="added-to-cart-message"></div>
+            <div class="button">
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+        <div class="product">
+            <div class="product-image">
+                <img src="Amazon images/cotton-bath-towels-teal.webp" 
+                alt="cotton-bath-towels-teal"
+                width="679px"
+                height="753px"
+                loading="lazy"
+                class="Imageproduct"
+                >
+            </div>
+            <div class="product-description">
+                <p>100% Cotton Bath Towels - 2 Pack, Light Teal</p>
+            </div>
+            <div class="product-rating">
+                <img src="Amazon images/rating-45.png" 
+                    alt="rating"
+                    width="192px"
+                    height="38px"
+                    loading="lazy"
+                    class="rating-image"
+                    >
+                    <p class="rating-quantity">93</p>
+            </div>
+            <div class="product-price">
+                <p>$21.10</p>
+            </div>
+            <div class="product-quantity">
+                <select name="js-quantity" id="js-quantity">
+                    <option selected value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+            <div class="product-spacer"></div>
+            <div class="added-to-cart-message"></div>
+            <div class="button">
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+        <div class="product">
+            <div class="product-image">
+                <img src="Amazon images/knit-athletic-sneakers-pink.webp" 
+                alt="knit-athletic-sneakers-pink"
+                width="679px"
+                height="753px"
+                loading="lazy"
+                class="Imageproduct"
+                >
+            </div>
+            <div class="product-description">
+                <p>Waterproof Knit Athletic Sneakers - Pink</p>
+            </div>
+            <div class="product-rating">
+                <img src="Amazon images/rating-45.png" 
+                    alt="rating"
+                    width="192px"
+                    height="38px"
+                    loading="lazy"
+                    class="rating-image"
+                    >
+                    <p class="rating-quantity">89</p>
+            </div>
+            <div class="product-price">
+                <p>$33.90</p>
+            </div>
+            <div class="product-quantity">
+                <select name="js-quantity" id="js-quantity">
+                    <option selected value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+            <div class="product-spacer"></div>
+            <div class="added-to-cart-message"></div>
+            <div class="button">
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+        <div class="product">
+            <div class="product-image">
+                <img src="Amazon images/countertop-blender-64-oz.jpg" 
+                alt="countertop-blender-64-oz"
+                width="679px"
+                height="753px"
+                loading="lazy"
+                class="Imageproduct"
+                >
+            </div>
+            <div class="product-description">
+                <p>Countertop Blender - 64oz, 1400 Watts</p>
+            </div>
+            <div class="product-rating">
+                <img src="Amazon images/rating-4.png" 
+                    alt="rating"
+                    width="192px"
+                    height="38px"
+                    loading="lazy"
+                    class="rating-image"
+                    >
+                    <p class="rating-quantity">3</p>
+            </div>
+            <div class="product-price">
+                <p>$107.47</p>
+            </div>
+            <div class="product-quantity">
+                <select name="js-quantity" id="js-quantity">
+                    <option selected value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+            <div class="product-spacer"></div>
+            <div class="added-to-cart-message"></div>
+            <div class="button">
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+        <div class="product">
+            <div class="product-image">
+                <img src="Amazon images/floral-mixing-bowl-set.jpg" 
+                alt="floral-mixing-bowl-set"
+                width="679px"
+                height="753px"
+                loading="lazy"
+                class="Imageproduct"
+                >
+            </div>
+            <div class="product-description">
+                <p>10-Piece Mixing Bowl Set with Lids - Floral</p>
+            </div>
+            <div class="product-rating">
+                <img src="Amazon images/rating-5.png" 
+                    alt="rating"
+                    width="192px"
+                    height="38px"
+                    loading="lazy"
+                    class="rating-image"
+                    >
+                    <p class="rating-quantity">679</p>
+            </div>
+            <div class="product-price">
+                <p>$38.99</p>
+            </div>
+            <div class="product-quantity">
+                <select name="js-quantity" id="js-quantity">
+                    <option selected value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+            <div class="product-spacer"></div>
+            <div class="added-to-cart-message"></div>
+            <div class="button">
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+        <div class="product">
+            <div class="product-image">
+                <img src="Amazon images/kitchen-paper-towels-30-pack.jpg" 
+                alt="kitchen-paper-towels-30-pack"
+                width="679px"
+                height="753px"
+                loading="lazy"
+                class="Imageproduct"
+                >
+            </div>
+            <div class="product-description">
+                <p>2-Ply Kitchen Paper Towels - 30 Pack</p>
+            </div>
+            <div class="product-rating">
+                <img src="Amazon images/rating-45.png" 
+                    alt="rating"
+                    width="192px"
+                    height="38px"
+                    loading="lazy"
+                    class="rating-image"
+                    >
+                    <p class="rating-quantity">1045</p>
+            </div>
+            <div class="product-price">
+                <p>$57.99</p>
+            </div>
+            <div class="product-quantity">
+                <select name="js-quantity" id="js-quantity">
+                    <option selected value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+            <div class="product-spacer"></div>
+            <div class="added-to-cart-message"></div>
+            <div class="button">
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+        <div class="product">
+            <div class="product-image">
+                <img src="Amazon images/men-cozy-fleece-zip-up-hoodie-red.jpg" 
+                alt="red Hoodie"
+                width="679px"
+                height="753px"
+                loading="lazy"
+                class="Imageproduct"
+                >
+            </div>
+            <div class="product-description">
+                <p>Men's Full-Zip Hooded Fleece Sweatshirt</p>
+            </div>
+            <div class="product-rating">
+                <img src="Amazon images/rating-45.png" 
+                    alt="rating"
+                    width="192px"
+                    height="38px"
+                    loading="lazy"
+                    class="rating-image"
+                    >
+                    <p class="rating-quantity">3157</p>
+            </div>
+            <div class="product-price">
+                <p>$24.00</p>
+            </div>
+            <div class="product-quantity">
+                <select name="js-quantity" id="js-quantity">
+                    <option selected value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+            <div class="product-spacer"></div>
+            <div class="added-to-cart-message"></div>
+            <div class="button">
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+        -->
+    </main>
+    <footer></footer>
+    <script src="amazon.js"></script>
+</body>
+</html>
